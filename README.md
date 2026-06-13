@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi there! 👋 I'm Mabel
 
-<!--
-**mabelcastrodev/mabelcastrodev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Engineering Student from Peru 🇵🇪
 
-Here are some ideas to get you started:
+I'm passionate about technology and continuous learning. Currently, I'm building a strong foundation in software development and documenting my learning journey through projects on GitHub.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+
+- ☕ Java
+- 🗄️ SQL
+- 🌿 Git & GitHub
+- 📚 Data Structures and Algorithms
+
+## 🎯 Goals
+
+- Build practical Java projects
+- Improve problem-solving skills
+- Learn backend development
+- Create a professional software development portfolio
+
+## 🛠️ Technologies
+
+- Java
+- SQL
+- Git
+- GitHub
+- NetBeans
+
+## 📂 Featured Projects
+
+🚧 Coming soon...
+
+## 📫 Connect with Me
+
+- 📍 Lima, Peru
+
+---
+
+⭐ *"Every expert was once a beginner."*
+
